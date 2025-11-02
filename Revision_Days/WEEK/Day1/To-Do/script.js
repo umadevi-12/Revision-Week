@@ -16,6 +16,7 @@ function addTask() {
         li.classList.toggle("completed");
         toggleClearButton();
     });
+    //click button
 
     const delBtn = document.createElement("button");
     delBtn.textContent = "X";
@@ -41,3 +42,4 @@ function toggleClearButton() {
     const completedExists = document.querySelectorAll(".completed").length > 0;
     clearCompleted.classList.toggle("hidden", !completedExists);
 }
+
