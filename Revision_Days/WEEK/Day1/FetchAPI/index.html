@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MealDB Fetch App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>🍽️ Meal Finder</h1>
+
+
+    <input type="text" id="searchInput" placeholder="Search by name or category">
+
+    <div class="btn-group">
+        <button onclick="sortByNameAZ()">Sort Name A → Z</button>
+        <button onclick="sortByNameZA()">Sort Name Z → A</button>
+        <button onclick="sortByAreaAZ()">Sort Area A → Z</button>
+        <button onclick="sortByAreaZA()">Sort Area Z → A</button>
+        <button onclick="resetData()">Reset</button>
+    </div>
+
+    <div id="mealContainer" class="container"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
